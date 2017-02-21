@@ -1,7 +1,7 @@
 ## Requirements ##
 For using this framework you will need at least the following:
 * PHP >= 5.6
-* cURL (if you want to make use of remote functionality of the DOMHelper and FileHelper)
+* cURL (if you want to make use of remote functionality of the [DOMHelper](/Mash-Coding/alexa-php-framework/wiki/Documentation:-Helpers#domhelper) and/or [FileHelper](/Mash-Coding/alexa-php-framework/wiki/Documentation:-Helpers#filehelper))
 
 ## Installation ##
 You can install the framework by using composer and thus adding it into your projects `composer.json` as follows:

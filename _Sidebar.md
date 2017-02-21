@@ -11,4 +11,4 @@
   * [Request Handlers](/Mash-Coding/alexa-php-framework/wiki/Documentation:-Request-Handlers)
   * [JSONObject](/Mash-Coding/alexa-php-framework/wiki/Documentation:-JSONObject)
   * [Exceptions](/Mash-Coding/alexa-php-framework/wiki/Documentation:-Exceptions)
-  * [Helpers](/Mash-Coding/alexa-php-framework/wiki/Documentation:-Helper-Classes)
+  * [Helpers](/Mash-Coding/alexa-php-framework/wiki/Documentation:-Helpers)

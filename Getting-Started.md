@@ -3,6 +3,7 @@ For using this framework you will need at least the following:
 * PHP >= 5.6
 * cURL (if you want to make use of remote functionality of the [DOMHelper](/Mash-Coding/alexa-php-framework/wiki/Documentation:-Helpers#domhelper) and/or [FileHelper](/Mash-Coding/alexa-php-framework/wiki/Documentation:-Helpers#filehelper))
 
+<br>
 ## Installation ##
 You can install the framework by using composer and thus adding it into your projects `composer.json` as follows:
 ```JSON
@@ -26,7 +27,9 @@ After having created/updated your `composer.json`, run `composer install` (or `c
 
 _Note: Currently this repository isn't listed in Packagist, which is why you have to specify the git-repository manually (and as `dev-master`)._
 
+<br>
 ## Setup ##
+
 ### Project structure ###
 For easiest setup (without changing the configs too much), we recommend you to use the following project structure:
 ```
@@ -61,16 +64,21 @@ You can implement/execute the framework with the following lines:
 ```
 Yes, it really is just that simple! The most work is done in the _config-file_ and in the _intent-classes_, though even there you haven't necessarily that much work!
 
+<br>
 ## Your first skill ##
 To get your first self-made skill running, there are only a few things to do:
-* setup your skill on [developer.amazon.com](#amazon-developer-portal)
-* edit the [alexa.json](#alexa.json)
-* create the [IntentClass](#intentclass)
-* and then [test your skill](#test-your-skill)
 
+1. setup your skill on [developer.amazon.com](#amazon-developer-portal)
+2. edit the [alexa.json](#alexa.json)
+3. create the [IntentClass](#intentclass)
+4. then [test your skill](#test-your-skill)
+
+<br>
 ### Amazon Developer Portal ###
 As first thing to do you will have to login in the [Amazon Developer Portal](https://developer.amazon.com/edw/home.html), then navigate to the [Alexa Skill list](https://developer.amazon.com/edw/home.html#/skills/list) and click on `Add a New Skill`.
 You will be asked for a whole bunch of information, such as the skills **type**, **name**, **invocation name** and so on. Let's get through them quickly...
+
+-----
 
 #### Skill information ####
 * __Skill Type__: specifies the interaction model you want use (in our case you have to choose `Custom`)
@@ -80,6 +88,8 @@ You will be asked for a whole bunch of information, such as the skills **type**,
 * __Invocation Name__: voice activiation command for the skill, `Alexa, ask <invocation name>...`
 * Global Fields (apply to all languages)
   * __Audio Player__: set to true if your skill will play audio as response (currently not supported by the framework)
+
+-----
 
 #### Interaction model ####
 * __Intent Schema__: kind of the config for the skill on the amazon server, f.e.:
@@ -111,14 +121,20 @@ You will be asked for a whole bunch of information, such as the skills **type**,
     ```
     which makes it possible to say `Alexa, ask <skillName> to say hello world`. Be advised that you should use **clear differences** for saying different intents (adding another intent like `<anotherIntent> make {<anotherArgument>}` will surely cause trouble to Alexa).
 
+-----
+
 #### Configuration ####
 * __Service Endpoint Type__: since we want to use the this PHP framework on our own server, choose `HTTPS`
   * _Geographical region_: you may choose different servers for the regions (might be important for performance)
   * _Region input_: insert the url to your projects public folder
 * __Account Linking__: choose this if the user will be required to be authenticated in order to use functions of your skill (not supported by this framework yet)
 
+-----
+
 #### SSL Certificate ####
 * __Certificate for Endpoint__: choose what fits for your server (be advised though that **publishing a skill** is not possible when providing a self-signed certificate)
+
+-----
 
 #### Publishing Information ####
 * Global Fields (apply to all languages)
@@ -134,6 +150,8 @@ You will be asked for a whole bunch of information, such as the skills **type**,
   * __Small Icon__: 108 x 108 pixel image for smaller displays
   * __Large Icon__: 512 x 512 pixel image for larger displays
 
+-----
+
 #### Privacy & Compliance ####
 * Global Fields
   * __Privacy__
@@ -145,6 +163,9 @@ You will be asked for a whole bunch of information, such as the skills **type**,
 * __Privacy Policy URL (Optional)__: if you have a privacy policy, you may link it here
 * __Terms of Use URL (Optional)__: if you have terms of use, you may link them here
 
+-----
+
+<br>
 ### alexa.json ###
 Now that we are done configuring our skill in the backend of Amazon, we can now proceed to setting the skill up on our server. The config, in our case located under `/config/alexa.json`, will be loaded and will override the default config of the framework, located under `/vendor/mash-coding/alexa-php-framework/config/default.json`. Since the config-files will be merged recursively, it is possible to change every single property of the default config (f.e. you can override the used namespace for skills or set another path to load the skills from or whatever else).
 For setting up your, at Amazon defined, skill, you will have to write the `alexa.json` like this:
@@ -188,6 +209,9 @@ For setting up your, at Amazon defined, skill, you will have to write the `alexa
 ```
 _Note: Be advised that the framework will automatically append `Intent` to the `<phpClassOfTheIntent>`!_
 
+-----
+
+<br>
 ### IntentClass ###
 After having set up our basic config, we can now go on with writing our PHP-class, which should be located, by default, in `/src/skills/<skillAlias>/<phpClassOfTheIntent>Intent.php`:
 ```PHP
@@ -207,6 +231,9 @@ After having set up our basic config, we can now go on with writing our PHP-clas
     }
 ```
 
+-----
+
+<br>
 ### Test your skill ###
 That's it! It wasn't that difficult was it?
 Now that you have set up the framework, you may define multiple skills which direct their requests to your project, you just have to change the `alexa.json` accordingly!

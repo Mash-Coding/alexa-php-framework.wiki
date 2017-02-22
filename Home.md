@@ -6,3 +6,6 @@ This framework is meant for fetching and processing requests send by an **Amazon
 
 ### Amazon Echo? ###
 For those who haven't heard about it yet: Amazon Echo is a cloud-based voice-interaction device. You just do things by saying them. Read more about it here: [amazon.com](https://developer.amazon.com/echo).
+
+### Mash-Coding ###
+_Mash-Coding_ is a small project and was founded by Feanturi in Spring 2016. They are working on different projects, which mainly are web applications of some sort (or like this project, a framework).

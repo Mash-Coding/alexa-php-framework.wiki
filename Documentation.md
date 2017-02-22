@@ -23,7 +23,7 @@ Whatever you do in your script, _the sending device **always** expects a valid r
 The request handlers will be called by the requests type. So a usual request from an Amazon Echo device will probably be an `IntentRequest`, since the user has _an intent behind his command_ to Amazon Echo.
 
 <br>
-## [Exception](/Mash-Coding/alexa-php-framework/wiki/Documentation:-Exception) ##
+## [Exceptions](/Mash-Coding/alexa-php-framework/wiki/Documentation:-Exceptions) ##
 Every developer knows of the term 'Exception' and in this framework they play a special role, as you will see when checking the [documentation page](/Mash-Coding/alexa-php-framework/wiki/Documentation:-Exception) out.
 
 <br>
